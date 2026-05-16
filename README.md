@@ -1,5 +1,7 @@
 # ECG Trainer
 
+**Live app: [frabjous-conkies-543341.netlify.app](https://frabjous-conkies-543341.netlify.app)**
+
 A flashcard-style web app for practising 12-lead ECG interpretation. Work through 22 real ECG cases across rhythm, ischaemia, conduction, and other categories — view the tracing, write your interpretation, then reveal the diagnosis, key findings, and a clinical pearl.
 
 ---
@@ -139,10 +141,14 @@ To add a new case: copy an existing entry, change the fields, drop the image int
 
 ---
 
-## Building for production
+## Deployment
+
+The app is hosted for free on [Netlify](https://netlify.com) at [frabjous-conkies-543341.netlify.app](https://frabjous-conkies-543341.netlify.app).
+
+Any push to the `main` branch automatically triggers a redeploy. To build locally:
 
 ```bash
 npm run build
 ```
 
-Output goes to `dist/`. You can host it for free on [Netlify](https://netlify.com), [Vercel](https://vercel.com), or [GitHub Pages](https://pages.github.com).
+Output goes to `dist/`.
